@@ -139,7 +139,7 @@
                 </div>
             </div>
         </div>
-        <h1 class="text-lg text-center">&copy; 2024 All rights reserved for <a href="https://codetype-platform.vercel.app" class="font-bold text-indigo-600" title="Code Type">Code Type</a></h1>
+        <h1 class="text-lg text-center">&copy; 2024 All rights reserved for <a href="https://skybal.shop" class="font-bold text-indigo-600" title="Skybal Shop">Skybal Shop</a></h1>
     </div>
     <div>
         <span class="absolute left-0 bottom-0 z-[-1]">
